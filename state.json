@@ -9,11 +9,12 @@
         "5.8.7"
       ],
       "initialized": true,
-      "last_check": "2026-11-30T03:13:40+00:00",
+      "last_check": "2026-11-30T15:00:30+00:00",
       "latest": "5.9.0"
     },
     "Null9797/halo-tv": {
       "seen": [
+        "v4.0-halo",
         "v3.6.1-halo",
         "v3.6-halo",
         "v3.5.4-halo",
@@ -31,8 +32,8 @@
         "v3.2.7-halo"
       ],
       "initialized": true,
-      "last_check": "2026-11-30T03:13:40+00:00",
-      "latest": "v3.6.1-halo"
+      "last_check": "2026-11-30T15:00:31+00:00",
+      "latest": "v4.0-halo"
     }
   }
 }
