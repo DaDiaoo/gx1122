@@ -12,11 +12,14 @@
         "5.8.7"
       ],
       "initialized": true,
-      "last_check": "2026-12-09T02:21:03+00:00",
+      "last_check": "2026-12-09T16:06:37+00:00",
       "latest": "5.9.3"
     },
     "Null9797/halo-tv": {
       "seen": [
+        "assistant-v2.1",
+        "assistant-v2.0",
+        "assistant-ios-v1.0",
         "assistant-v1.2.1",
         "v4.2.1-halo",
         "assistant-v1.2",
@@ -43,8 +46,8 @@
         "v3.2.7-halo"
       ],
       "initialized": true,
-      "last_check": "2026-12-09T02:21:04+00:00",
-      "latest": "assistant-v1.2.1"
+      "last_check": "2026-12-09T16:06:37+00:00",
+      "latest": "assistant-v2.1"
     }
   }
 }
