@@ -2,10 +2,11 @@
   "repos": {
     "FongMi/Release": {
       "seen": [
+        "5.9.5",
         "5.9.4",
         "5.9.3",
-        "5.9.2",
         "module",
+        "5.9.2",
         "5.9.1",
         "5.9.0",
         "5.8.9",
@@ -13,11 +14,14 @@
         "5.8.7"
       ],
       "initialized": true,
-      "last_check": "2026-12-18T04:33:35+00:00",
-      "latest": "5.9.4"
+      "last_check": "2026-12-18T10:59:05+00:00",
+      "latest": "5.9.5"
     },
     "Null9797/halo-tv": {
       "seen": [
+        "v5.0-halo",
+        "assistant-v3.0",
+        "assistant-ios-v2.0",
         "v4.5-halo",
         "v4.3.4-halo",
         "v4.3.1-halo",
@@ -51,8 +55,8 @@
         "v3.2.7-halo"
       ],
       "initialized": true,
-      "last_check": "2026-12-18T04:33:36+00:00",
-      "latest": "v4.5-halo"
+      "last_check": "2026-12-18T10:59:05+00:00",
+      "latest": "v5.0-halo"
     }
   }
 }
